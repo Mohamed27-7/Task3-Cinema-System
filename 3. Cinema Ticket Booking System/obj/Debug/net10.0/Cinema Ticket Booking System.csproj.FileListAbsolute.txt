@@ -1,0 +1,14 @@
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\bin\Debug\net10.0\Cinema Ticket Booking System.exe
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\bin\Debug\net10.0\Cinema Ticket Booking System.deps.json
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\bin\Debug\net10.0\Cinema Ticket Booking System.runtimeconfig.json
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\bin\Debug\net10.0\Cinema Ticket Booking System.dll
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\bin\Debug\net10.0\Cinema Ticket Booking System.pdb
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\obj\Debug\net10.0\Cinema Ticket Booking System.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\obj\Debug\net10.0\Cinema Ticket Booking System.AssemblyInfoInputs.cache
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\obj\Debug\net10.0\Cinema Ticket Booking System.AssemblyInfo.cs
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\obj\Debug\net10.0\Cinema Ticket Booking System.csproj.CoreCompileInputs.cache
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\obj\Debug\net10.0\Cinema Ticket Booking System.dll
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\obj\Debug\net10.0\refint\Cinema Ticket Booking System.dll
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\obj\Debug\net10.0\Cinema Ticket Booking System.pdb
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\obj\Debug\net10.0\Cinema Ticket Booking System.genruntimeconfig.cache
+D:\Mohammed\Dev\Projects\.net\IEEE\3. Cinema Ticket Booking System\obj\Debug\net10.0\ref\Cinema Ticket Booking System.dll
